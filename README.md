@@ -14,7 +14,7 @@
 
 貨船需要 AISStream API 金鑰；附近攝影機需要 Windy Webcams API 金鑰。啟動後可透過網頁設定，服務會儲存在後端執行目錄的 ais-config.json 與 windy-config.json。這些檔案已列入 .gitignore，請勿加入 Git 或公開分享。
 
-Windows 啟動器將後端程式複製到使用者 Documents 下的本機執行目錄，設定檔保留在該處。網站只供本機使用，後端監聽 127.0.0.1。
+Windows 啟動器將後端程式複製到本機執行目錄 `%LOCALAPPDATA%\EarthRadio\Runtime`（避開 OneDrive 與中文路徑），設定檔保留在該處；舊版位於 `%USERPROFILE%\DocumentsCodexEarthRadioRuntime` 的設定檔會在首次啟動時自動複製過去。網站只供本機使用，後端監聽 127.0.0.1。
 
 ## 資料與限制
 

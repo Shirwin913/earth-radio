@@ -3836,8 +3836,8 @@ function createService() {
       res.end(JSON.stringify(data));
     };
     if (req.method === "POST" && url.pathname === "/api/ships/config") {
-      const origin = req.headers.origin;
-      if (origin && origin !== "http://127.0.0.1:4186" && origin !== "http://localhost:4186") {
+      const origin = req.headers.origin, port = Number(process.env.PORT || process.env.EARTH_RADIO_PORT) || 4186;
+      if (origin && origin !== "http://127.0.0.1:" + port && origin !== "http://localhost:" + port) {
         reply(403, { error: "Use the local launcher page" });
         return true;
       }
